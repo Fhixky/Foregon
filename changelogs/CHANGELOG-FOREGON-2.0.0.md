@@ -59,3 +59,5 @@ Summary of changes here!
 <summary>Updated (5)</summary>
 - MezzConfig (0.7.1) -> (0.7.3)
 - YUNG's Better Caves (4.1.2) -> (4.1.3)
+
+</details>
