@@ -9,6 +9,9 @@ Summary of changes here!
 <blockquote>
 
 - Disabled finding Sophisticated Backpacks in chests/loot chests.
+
+</details>
+
 ---
 
 ## 🛠️ Mods
