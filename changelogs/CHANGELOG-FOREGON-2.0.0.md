@@ -5,7 +5,7 @@
 Summary of changes here!
 
 <details open>
-<summary>Github Commits :octocat:</summary>
+<summary>Config Updates :octocat:</summary>
 <blockquote>
 
 - Disabled finding Sophisticated Backpacks in chests/loot chests.
