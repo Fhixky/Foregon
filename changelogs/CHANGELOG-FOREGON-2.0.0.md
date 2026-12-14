@@ -34,6 +34,7 @@ Summary of changes here!
 - Refined Storage - Curios Integration (2.0.1)
 - Refined Storage - JEI Integration (2.0.1)
 - Refined Storage - Quartz Arsenal (2.0.6)
+- Serene Seasons (26.1.2-26.1.2.0.4)
 - Shogi (26.1.2-26.1.2.12)
 - Sophisticated Backpacks (26.1.2-3.26.28.2290)
 - Sophisticated Core (26.1.2-1.5.48.2536)
