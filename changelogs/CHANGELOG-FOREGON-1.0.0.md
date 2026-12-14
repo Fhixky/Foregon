@@ -33,7 +33,7 @@ Summary of changes here!
 - TerraBlender (26.1.2-26.1.2.0.3)
 - Terralith (26.1_v2.6.1)
 - YUNG's API (26.1.2-NeoForge-6.1.3)
-- YUNG's Better Caves (26.1.2-NeoForge-4.1.2)
+- YUNG's Better Caves (26.1.2-NeoForge-4.1.3)
 - YUNG's Better Desert Temples (26.1.2-NeoForge-5.1.1)
 - YUNG's Better Dungeons (26.1.2-NeoForge-6.1.1)
 - YUNG's Better End Island (26.1.2-NeoForge-4.1.0)
