@@ -26,7 +26,7 @@ Summary of changes here!
 - Just Enough Resources (JER) (neoforge-26.1.2-1.10.1.56)
 - Lithostitched (1.8.1-neoforge-26.1)
 - Lootr (neoforge-26.1.2-1.23.38.123)
-- MezzConfig (neoforge-0.7.1)
+- MezzConfig (neoforge-0.7.3)
 - Mouse Tweaks (mc26.1-2.31)
 - Searchables (26.1.2-1.0.2)
 - Sodium (neoforge-0.9.4-mc26.1.2)
