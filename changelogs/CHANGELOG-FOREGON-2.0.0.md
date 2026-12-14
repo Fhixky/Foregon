@@ -36,7 +36,7 @@ Summary of changes here!
 - Refined Storage - Quartz Arsenal (2.0.6)
 - Shogi (26.1.2-26.1.2.12)
 - Sophisticated Backpacks (26.1.2-3.26.28.2290)
-- Sophisticated Core (26.1.2-26.1.2.0.3)
+- Sophisticated Core (26.1.2-1.5.48.2536)
 - Sophisticated Storage (26.1.2-1.5.139.2275)
 - Storage Drawers (26.1.0.2)
 - The Aether II (26.1.2-alpha.42)
