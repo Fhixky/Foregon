@@ -1,6 +1,6 @@
 Foregon
 ======
-This is the official repository and issue-tracker for Foregon 1.12.2
+This is the official repository and issue-tracker for Foregon 1.21.1
 
 Does Foregon actually have an forge?? Really.. No!
 
